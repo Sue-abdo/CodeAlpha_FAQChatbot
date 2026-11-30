@@ -31,7 +31,7 @@ CodeAlpha_FAQChatbot/
 
 ## Installation
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_FAQChatbot.git
+git clone https://github.com/Sue-abdo/CodeAlpha_FAQChatbot.git
 cd CodeAlpha_FAQChatbot
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
